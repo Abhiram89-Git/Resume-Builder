@@ -189,7 +189,7 @@ export default function ResumeGenerator() {
       <div className="max-w-7xl mx-auto">
 
         <div className="mb-8 text-center">
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-2 tracking-tight">Resume Builder Pro</h1>
+          <h1 className="text-4xl md:text-5xl font-bold text-white mb-2 tracking-tight">Resume Builder</h1>
           <p className="text-blue-200 text-lg">Choose your template, fill your details, download instantly</p>
         </div>
 
